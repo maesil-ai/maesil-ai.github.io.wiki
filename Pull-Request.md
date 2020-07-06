@@ -4,7 +4,7 @@
   * [Step 1: Fork](#step-1-fork)
   * [Step 2: Build](#step-2-build)
   * [Step 3: Branch](#step-3-branch)
-* [Making Changes](#making-changes)
+* [편집한 코드 올리기](#편집한-코드-올리기)
   * [Step 4: Code](#step-4-code)
   * [Step 5: Commit](#step-5-commit)
     * [Commit message guidelines](#commit-message-guidelines)
@@ -48,31 +48,23 @@ $ git fetch upstream
 $ git checkout -b my-branch -t upstream/master
 ```
 
-## Making Changes
+## 편집한 코드 올리기
 
 ### Step 4: Code
 
-Most pull requests opened against the `utilForever/RosettaStone` repository include
-changes to either the core C/C++ code in the `Includes/` or `Sources/` folders,
-3rd-party libraries in the `Libraries/` folder, console or GUI program in the `Programs/` folder,
-the documentation in `Documents/` or tests in the `Tests/` folder.
+프로젝트 안의 소스 코드에서, 원하는 부분을 편집합니다.
 
-***NOTE: Please be sure to apply `.clang-format` from time to time on any code changes
-to ensure that they follow the project's code style.***
 
 ### Step 5: Commit
 
-It is recommended to keep your changes grouped logically within individual
-commits. Many contributors find it easier to review changes that are split
-across multiple commits. There is no limit to the number of commits in a
-pull request.
+편집한 코드들을 commit합니다. 여러 개의 코드를 편집했을 경우에는, 같은 기능/부분의 편집들을 묶어서 여러 개의 commit으로 나누어주세요. 한 push request 안에 몇 개의 commit이 들어가든 괜찮습니다.
 
 ```
 $ git add my/changed/files
 $ git commit
 ```
 
-Note that multiple commits often get squashed when they are landed.
+여러 개의 commit이 합쳐질 수도 있습니다.
 
 #### Commit message guidelines
 
@@ -153,9 +145,8 @@ Please do not submit patches that fail either check.
 
 ### Step 8: Push
 
-Once your commits are ready to go -- with passing tests and linting --
-begin the process of opening a pull request by pushing your working branch
-to your fork on GitHub.
+위의 테스트와 linter를 통과했다면, commit할 준비가 되었습니다.
+branch를 origin에 push해서 pull request를 열 준비를 하세요.
 
 ```
 $ git push origin my-branch
