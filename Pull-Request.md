@@ -152,8 +152,6 @@ branch를 origin에 push해서 pull request를 열 준비를 하세요.
 $ git push origin my-branch
 ```
 
-** 현재 Remote push 권한이 우리에게 없어서 push를 할 수가 없습니다,,, **
-
 ### Step 9: Opening the Pull Request
 
 From within GitHub, opening a new pull request will present you with a template
