@@ -14,5 +14,5 @@
 * AI 헬스 트레이닝 컨텐츠 생태계
 
 # 기여하기
-* [Issue 올리기](./Issue)
-* [Pull Request 올리기](./Pull-Request)
+* [Issue 올리기](./Issue-올리기)
+* [Pull Request 올리기](./Pull-Request-올리기)
