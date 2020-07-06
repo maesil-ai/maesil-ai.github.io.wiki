@@ -13,7 +13,7 @@
 * 가상으로 트레이너, 친구와 함께할 수 있는 
 * AI 헬스 트레이닝 컨텐츠 생태계
 
-# 프로젝트 올리기
+# 기여하기
 * [Issue 올리기](./Issue)
 * [Commit하기](./Commit)
 * [Pull Request](./Pull-Request)
