@@ -1,8 +1,13 @@
 # MediaPipe
+
+## 개요
+
 - 머신러닝 파이프 라인을 구축하기 위한 그래프 기반 프레임워크
 - 크로스 플랫폼
 - 오디오,비디오 스트림과 같은 데이터들이 그래프에 입력됨->object_localization 및 face landmark같은 정보 출력
+
 ## basic
+
  *  Packet
     - MediaPipe의 기본 데이터 흐름 단위
     - 타임스탬프와 공유 포인터를 포함
@@ -21,3 +26,7 @@
  *  Packet Ports
     - 포트를 통해 전송 되는 패킷 유형
     - 출력 스트림 포트는 입력 포트 수에 관계없이 연결 가능
+
+## [Calculators](./Calculators)
+
+![image](uploads/10ae154bca9a6028b3620527a716f402/image.png)
