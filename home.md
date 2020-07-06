@@ -7,4 +7,6 @@
 * 김준원
 
 # 프로젝트 올리기
-* [Push Request](./Push-Request)
+* [Issue 올리기](./Issue)
+* [Commit하기](./Commit)
+* [Pull Request](./Pull-Request)
