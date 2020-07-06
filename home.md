@@ -8,6 +8,12 @@
 
 ![image](uploads/1342c91c1d5ab9610bd2dfc2d99498a7/image.png)
 
+# 기술
+
+## Pose Estimation
+
+* [Mediapipe](./Mediapipe)
+
 # 기여하기
 * [Issue 올리기](./Issue-올리기)
 * [Pull Request 올리기](./Pull-Request-올리기)
