@@ -1,32 +1,21 @@
 # Issues
 
 * [How to Contribute in Issues](#how-to-contribute-in-issues)
-* [Asking for General Help](#asking-for-general-help)
 * [Submitting a Bug Report](#submitting-a-bug-report)
 * [Triaging a Bug Report](#triaging-a-bug-report)
 * [Resolving a Bug Report](#resolving-a-bug-report)
 
 ## How to Contribute in Issues
 
-For any issue, there are fundamentally three ways an individual can
-contribute:
+프로젝트에서 문제를 발견하면, 문제 해결에 기여할 수 있는 방법은 세 가지가 있습니다.
 
-1. By opening the issue for discussion: For instance, if you believe that you
-   have uncovered a bug in RosettaStone, creating a new issue in the this repository issue tracker is the way to report it.
-2. By helping to triage the issue: This can be done either by providing
-   supporting details (a test case that demonstrates a bug), or providing
-   suggestions on how to address the issue.
-3. By helping to resolve the issue: Typically this is done either in the form
-   of demonstrating that the issue reported is not a problem after all, or more
-   often, by opening a Pull Request that changes some bit of something in
-   this repository in a concrete and reviewable manner.
+1. 기존에 발견되지 않은 문제라면, Issue를 열어서, 문제가 있다는 것을 알립니다. 
+2. Issue에서 제시된 적 있는 문제라면, Issue에서 토론해 주세요. 문제가 발생하는 테스트 케이스를 제시하거나, 문제를 해결하는 방법을 제안해서 서술해 주세요.
+3. Pull request를 만듭니다. Repository의 일부를 바꾸어서, 구체적이고 검토 가능한 방식으로 문제를 해결합니다.
 
-## Asking for General Help
 
-Questions or requests for general help using RosettaStone
-should be directed to the [Discord chat](https://discord.gg/6R3UueR).
 
-## Submitting a Bug Report
+## 1. Submitting a Bug Report
 
 When opening a new issue in RosettaStone issue tracker, users will be
 presented with a basic template that should be filled in.
@@ -61,12 +50,9 @@ evaluate the report is a description of the behavior you are seeing and a simple
 test case we can use to recreate the problem on our own. If we cannot recreate
 the issue, it becomes impossible for us to fix.
 
-In order to rule out the possibility of bugs introduced by userland code, test
-cases should be limited, as much as possible, to using *only* RosettaStone APIs or programs.
-
 See [How to create a Minimal, Complete, and Verifiable example](https://stackoverflow.com/help/mcve).
 
-## Triaging a Bug Report
+## 2. Triaging a Bug Report
 
 Once an issue has been opened, it is not uncommon for there to be discussion
 around it. Some contributors may have differing opinions about the issue,
@@ -85,7 +71,7 @@ incorrect, explain *why* you feel that way with additional supporting context,
 and be willing to be convinced that you may be wrong. By doing so, we can often
 reach the correct outcome much faster.
 
-## Resolving a Bug Report
+## 3. Resolving a Bug Report
 
 In the vast majority of cases, issues are resolved by opening a Pull Request.
 The process for opening and reviewing a Pull Request is similar to that of
