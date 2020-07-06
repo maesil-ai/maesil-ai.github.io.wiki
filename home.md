@@ -15,5 +15,4 @@
 
 # 기여하기
 * [Issue 올리기](./Issue)
-* [Commit하기](./Commit)
-* [Pull Request](./Pull-Request)
+* [Pull Request 올리기](./Pull-Request)
