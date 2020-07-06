@@ -1,4 +1,7 @@
 # MediaPipe
+- 머신러닝 파이프 라인을 구축하기 위한 그래프 기반 프레임워크
+- 크로스 플랫폼
+- 오디오,비디오 스트림과 같은 데이터들이 그래프에 입력됨->object_localization 및 face landmark같은 정보 출력
 ## basic
  *  Packet
     - MediaPipe의 기본 데이터 흐름 단위
