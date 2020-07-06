@@ -68,13 +68,12 @@ $ git commit
 
 여러 개의 commit이 합쳐질 수도 있습니다.
 
-#### Commit message guidelines
+#### Commit 메시지 가이드라인
 
-A good commit message should describe what changed and why. RosettaStone project
-uses [semantic commit messages](https://conventionalcommits.org/) to streamline
-the release process.
 
-Before a pull request can be merged, it **must** have a pull request title with a semantic prefix.
+무엇이 왜 바뀌었는지를 서술합니다. [semantic commit messages](https://conventionalcommits.org/)의 규칙을 따릅니다.
+
+Pull request가 merge될 때, 올바른 semantic prefix를 가져야 합니다.
 
 Examples of commit messages with semantic prefixes:
 
