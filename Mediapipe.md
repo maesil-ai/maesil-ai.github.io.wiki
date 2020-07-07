@@ -8,6 +8,9 @@
 
 ## basic
 
+아래는 Hand Detection의 그래프이다.
+![image](uploads/cf283e99e7ab8bea9b8943dd222963bb/image.png)
+
  *  Packet
     - MediaPipe의 기본 데이터 흐름 단위
     - 타임스탬프와 공유 포인터를 포함
