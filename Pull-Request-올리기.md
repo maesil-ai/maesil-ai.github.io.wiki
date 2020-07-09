@@ -56,6 +56,12 @@ $ git checkout -b my-branch -t upstream/master
 
 프로젝트 안의 소스 코드에서, 원하는 부분을 편집합니다.
 
+편집하고 난 뒤, 코딩 스타일을 유지하고 가독성을 높게 유지해 주세요. 특히, 편집한 javascript 파일에 대해서 `eslint`와 `prettier`를 적용해 주세요.
+
+```
+$ npx eslint changed-file.js --fix
+$ npx prettier changed-file.js --write
+```
 
 ### Step 5: Commit
 
@@ -73,16 +79,14 @@ $ git commit
 
 무엇이 왜 바뀌었는지를 서술합니다. [semantic commit messages](https://conventionalcommits.org/)의 규칙을 따릅니다.
 
-Pull request가 merge될 때, 올바른 semantic prefix를 가져야 합니다.
-
-Examples of commit messages with semantic prefixes:
+Pull request가 merge될 때, commit 메시지들은 올바른 semantic prefix를 가지고 있어야 합니다. 다음은 올바른 semantic prefix를 가진 commit 메시지의 예시입니다.
 
 - `feat: allow provided config object to extend other configs`
 - `docs: correct spelling of CHANGELOG`
 - `feat(lang): add polish language`
 - `fix: correct minor typos in code`
 
-Common prefixes:
+다음은 공통된 prefix들 중 일부입니다:
 
   - fix: A bug fix
   - feat: A new feature
