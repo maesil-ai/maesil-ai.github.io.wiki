@@ -1,20 +1,17 @@
-# 코드블루
+# 매실 위키
+> AI 기반 홈트레이닝으로 매일매일 실내 운동! 
 
-안녕하세요! 소프트웨어 마에스트로 11기 코드블루 팀입니다. :grinning: 
+[![](https://i.imgur.com/SUq6Qz0.png)](https://maesil.ai)
 
-# 매실
+- [프로젝트 소개](./프로젝트-소개)
+- [프로젝트 개발](./프로젝트-개발)
+- [개빌 및 멘토링 기록](./개발-및-멘토링-기록)
+- [개발 규칙](./개발-규칙)
 
-**맞춤형 운동을 추천하고 부족한 부분을 AI가 코치해 주는 가상으로 트레이너, 친구와 함께할 수 있는 AI 헬스 트레이닝 컨텐츠 생태계**
+## 팀 소개
 
-![image](uploads/1342c91c1d5ab9610bd2dfc2d99498a7/image.png)
+![](https://i.imgur.com/5fj5zm7.jpg)
 
-# 기술
-
-## Pose Estimation
-
-* [Mediapipe](./Mediapipe)
-* [Calculators](./Calculators)
-
-# 기여하기
-* [Issue 올리기](./Issue-올리기)
-* [Pull Request 올리기](./Pull-Request-올리기)
+| [강보윤](./강보윤) | [김범규](./김범규) | [김준원](./김준원) |
+| -------- | -------- | -------- |
+| ![](https://i.imgur.com/6ltn4RC.jpg) | ![](https://i.imgur.com/A6JPfky.jpg) | ![](https://i.imgur.com/kQ89YAE.jpg) |
